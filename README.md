@@ -459,6 +459,8 @@ This repository tracks papers and resources about large language models (LLMs) i
 
 ## Legal Problems of Large Language Models
 
+- CommonsWire: A Maintained, Rights-Checked Corpus of Openly Licensed News in 50 Languages [paper](https://arxiv.org/abs/2612.05772) — Builds a 297,287-article corpus with article-level license and attribution records, source-page provenance and correction/removal history. Included for copyright and dataset provenance; source-page checks are not an independent legal determination or a claim of permission for every downstream use.
+
 - PopMelodyGen: A Copyright-Aware Platform for Controllable Pop-Melody Generation [paper](https://arxiv.org/abs/2611.28686) — Addresses copyrighted training-data reuse through rule-generated melodies, licensed RWC adaptation and near-copy similarity screening. Included for copyright/data-provenance risk, not as a legal language model or legal-task dataset; similarity checks and manual inspection do not determine infringement or guarantee copyright safety.
 
 - On the Challenges of Using LLMs in High-Risk AI Recruitment: Guiding Questions for Legal Conformity with the AI Act [paper](https://arxiv.org/abs/2611.27462) — HR-RAI maps Articles 9–15 and Annex IV to guiding questions and evidence requirements for recruitment systems integrating third-party GPAI models. Examines upstream/downstream information gaps; real-world user evaluation and broader safeguards such as Article 27 FRIA are future work, not demonstrated compliance outcomes.
@@ -801,6 +803,8 @@ This repository tracks papers and resources about large language models (LLMs) i
 - Do Small Models Use the Law You Give Them? Context-Injected Fine-Tuning for Legal QA in Bangladesh [paper](https://papers.cool/arxiv/2607.23446)
 
 ## Evaluation
+
+- Breaking the Rubric Ceiling: BiLevel Solution-Rubric Co-Evolution for Non-Verifiable Tasks [paper](https://arxiv.org/abs/2612.05418) — Evaluates adaptive rubrics on Chinese legal consultation (PLawBench) and professional legal analysis (PRBench-L), 12 tasks each. Legal scores vary by model and endpoint; the reported +3.4/+3.1 Avg.@1 gains pool five benchmarks, and single-seed rubric scores do not establish real-world legal correctness.
 
 - SARA: An Auditor-in-the-Loop LLM Recommender for Sustainability Reports [paper](https://arxiv.org/abs/2611.30839) — Evaluates 874 annotated requirements in only two CSRD reports. Topic filtering improves requirement-level matching F1 from 47.5 to 50.6 and reduces cost/runtime versus full-report matching; compliance verdicts have no gold annotations and were not evaluated.
 - VADE: A Verifiable Agent Data Engine from Professional Sources [paper](https://arxiv.org/abs/2611.30202) — One legal-background reviewer finds a substantive defect in 1/50 law tasks. Legal held-out pass rate improves from 1.6% to 12.7% after trajectory SFT, but model judges and source-selection bias remain; 93.5% expert acceptance refers to finance, not law.
