@@ -804,6 +804,8 @@ This repository tracks papers and resources about large language models (LLMs) i
 
 ## Evaluation
 
+- Private in Isolation, Revealing in Sequence: Privacy Games for Multi-Turn LLM Prompts [paper](https://arxiv.org/abs/2612.07555) — Uses five-turn CaseHOLD sessions to evaluate whether a client can obscure the legal topic while preserving answer quality. With public-reference utility scores, topic-inference accuracy is 0.28 (prior-only 0.20), with 0.61 answer accuracy on answered turns and 4.6 turns answered on average. The guarantee is conditional on its modeled topic, prior and public release pool; it is not a legal confidentiality or privilege guarantee.
+
 - Breaking the Rubric Ceiling: BiLevel Solution-Rubric Co-Evolution for Non-Verifiable Tasks [paper](https://arxiv.org/abs/2612.05418) — Evaluates adaptive rubrics on Chinese legal consultation (PLawBench) and professional legal analysis (PRBench-L), 12 tasks each. Legal scores vary by model and endpoint; the reported +3.4/+3.1 Avg.@1 gains pool five benchmarks, and single-seed rubric scores do not establish real-world legal correctness.
 
 - SARA: An Auditor-in-the-Loop LLM Recommender for Sustainability Reports [paper](https://arxiv.org/abs/2611.30839) — Evaluates 874 annotated requirements in only two CSRD reports. Topic filtering improves requirement-level matching F1 from 47.5 to 50.6 and reduces cost/runtime versus full-report matching; compliance verdicts have no gold annotations and were not evaluated.
