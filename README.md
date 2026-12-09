@@ -75,6 +75,8 @@ This repository tracks papers and resources about large language models (LLMs) i
 
 ## Applications of Large Language Models in Legal Tasks
 
+- Let the Reranker Read the Judgment: Long Query-Focused Evidence and a Query-Adaptive Mixture of Experts for Legal Retrieval [paper](https://arxiv.org/abs/2612.11751) — Reranks retrieved judgments, statutes, and licences using long query-focused excerpts plus a query-adaptive fuser. It cannot recover relevant documents absent from the first-stage pool.
+
 - MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding [paper](https://arxiv.org/abs/2612.11687) — Grounds LLM fact extraction in operative notes and enforces encoded CMS billing edits in an executable graph; scope is evidence-backed CPT coding, not a general compliance determination.
 - gTrex: Making LLM Extractions Auditable. Compliance-Grade Provenance with Five Levels of Grounding and Guarded Repair [paper](https://arxiv.org/abs/2612.09958) — Validates source containment and offsets for LLM-extracted quotations from court opinions, patents and contractual terms. It does not verify substantive legal support.
 
@@ -404,6 +406,8 @@ This repository tracks papers and resources about large language models (LLMs) i
 
 ## Legal Agent
 
+- SELAS: Self-Evolving Legal Agent System [paper](https://arxiv.org/abs/2612.12551) — Revises Swiss statute- and case-law retrieval skills using failure traces, expert-annotated citation feedback, a lesson reviewer, and clean-context verification. The loop updates skills rather than training a new law LLM.
+
 - MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding [paper](https://arxiv.org/abs/2612.11687) — The agent quotes operative-note facts while a deterministic executor enforces encoded billing rules and turns unresolved deciding facts into clinician questions.
 - Strategy of Inquiry: Operationalizing Discourse Theory for Learning to Ask [paper](https://arxiv.org/abs/2612.10285) — Trains an LLM to plan dependent questions and retrieve applicable statutes during simulated tax-filing intake using SARA-ASK. The agent gathers facts; the tax solver operates separately.
 
@@ -464,6 +468,8 @@ This repository tracks papers and resources about large language models (LLMs) i
 - From Obligation to Specification: A Survey on Validating EU AI Act Requirements in RE [paper](https://papers.cool/arxiv/2607.21608)
 
 ## Legal Problems of Large Language Models
+
+- AI Agents Are Not Agents: A Research Agenda for Fiduciary Duties and Accountability in AI Delegation [paper](https://arxiv.org/abs/2612.11930) — Reviews 62 selected sources on AI delegation through common-law agency and fiduciary duties, distinguishing user delegation from retained provider control. This is a legal research agenda, not a benchmark, a binding statement of law, or a tested liability allocation.
 
 - CommonsWire: A Maintained, Rights-Checked Corpus of Openly Licensed News in 50 Languages [paper](https://arxiv.org/abs/2612.05772) — Builds a 297,287-article corpus with article-level license and attribution records, source-page provenance and correction/removal history. Included for copyright and dataset provenance; source-page checks are not an independent legal determination or a claim of permission for every downstream use.
 
@@ -585,6 +591,8 @@ This repository tracks papers and resources about large language models (LLMs) i
 - Agentic Evaluation of Copyright Law Compliance [paper](https://papers.cool/arxiv/2607.21799)
 
 ## Data Resources for Large Language Models in Law
+
+- Cekura Bench: Benchmarking Realtime Voice Agents Under Cue-Anchored Perturbations [paper](https://arxiv.org/abs/2612.12131) — Includes 23 scripted Medicare brokerage intake scenarios testing recording and marketing disclosures, consent, and caregiver authority, within a broader 82-scenario voice-agent benchmark with mock tools and fictitious records.
 
 - Strategy of Inquiry: Operationalizing Discourse Theory for Learning to Ask [paper](https://arxiv.org/abs/2612.10285) — SARA-ASK contains 1,553 training and 523 test cases, with executable tax rules to check whether elicited facts suffice. Cases and taxpayer interactions are simulated.
 - HalluSination: A Multi-Task, Multi-Domain Sinhala Hallucination Benchmark [paper](https://arxiv.org/abs/2612.09668) — Includes manually aligned English–Sinhala legal-text translation examples from the Sri Lankan Constitution, Penal Code and selected Acts, within a broader Sinhala hallucination benchmark.
@@ -813,6 +821,11 @@ This repository tracks papers and resources about large language models (LLMs) i
 - Do Small Models Use the Law You Give Them? Context-Injected Fine-Tuning for Legal QA in Bangladesh [paper](https://papers.cool/arxiv/2607.23446)
 
 ## Evaluation
+
+- SELAS: Self-Evolving Legal Agent System [paper](https://arxiv.org/abs/2612.12551) — On the curated Swiss-law citation task, statute recall improves from 0.262 to 0.452 and F1 from 0.161 to 0.349. The table concerns citation retrieval, not legal-answer correctness; validation across jurisdictions and live practitioner feedback is not established.
+- Let the Reranker Read the Judgment: Long Query-Focused Evidence and a Query-Adaptive Mixture of Experts for Legal Retrieval [paper](https://arxiv.org/abs/2612.11751) — Across 21 legal datasets in four languages, long evidence lifts macro nDCG@10 from 79.40 to 81.30, with the mixture reaching 81.60; frozen variants also improve over short evidence in a three-dataset transfer test. These are retrieval, not downstream legal-answer, metrics.
+- Cekura Bench: Benchmarking Realtime Voice Agents Under Cue-Anchored Perturbations [paper](https://arxiv.org/abs/2612.12131) — For Medicare intake, 349 of 408 failed real-time calls were accepted by the transcript judge but rejected by the tool checker. The study also includes a specific recording-notice and marketing-disclaimer interruption test; benchmark scores do not certify regulatory compliance.
+- Sample Frequencies Are Not Probabilities: Label-Free Thresholds for Set-Valued Self-Consistency [paper](https://arxiv.org/abs/2612.13423) — Included for identifying clause categories in CUAD contract excerpts. The reported +0.009 F1 against ten-label threshold tuning is pooled over six domains, not a contract-only result; frequency is not a calibrated probability of legal correctness.
 
 - MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding [paper](https://arxiv.org/abs/2612.11687) — On 1,965 single-site notes, procedure-code micro-F1 reaches 74.6 with no observed violations of the encoded edit checks. The relevance is limited to specific CMS reimbursement rules; F1 omits units and modifiers, and billed codes are not independent legal ground truth.
 - Strategy of Inquiry: Operationalizing Discourse Theory for Learning to Ask [paper](https://arxiv.org/abs/2612.10285) — Qwen3-8B's fact sufficiency rises from 11.2% to 33.0% on 523 simulated tax-filing test cases. This is coverage of decision-relevant facts for the benchmark solver, not actual return accuracy or tax advice.
