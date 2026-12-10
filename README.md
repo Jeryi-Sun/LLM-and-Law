@@ -75,6 +75,11 @@ This repository tracks papers and resources about large language models (LLMs) i
 
 ## Applications of Large Language Models in Legal Tasks
 
+- Graph-Based Evidence Retrieval and System 1 Decisions for Insurance Question Answering in Persian and English [paper](https://arxiv.org/abs/2612.15075) — Builds reviewed links between insurance provisions, exclusions, and tables for evidence-grounded RAG on Iranian regulations and Singaporean policy wordings.
+- Automated Arabic Employment Contract Compliance Review under the Saudi Labor Law: The AraEmpCont Dataset and a Comparison of Fine-Tuning, RAG, and Hybrid LLM Approaches [paper](https://arxiv.org/abs/2612.14920) — Supports clause-level Arabic employment-contract review against Saudi Labor Law using fine-tuning, statute retrieval, article citation, and self-critique. Binding decisions remain with legal reviewers.
+- Towards Training Compact Encoders on Large Language Model Annotated Labels to Check Disclosures in Financial Reports [paper](https://arxiv.org/abs/2612.14819) — Uses LLM-derived duty lists and labels to train compact encoders that match German HGB statutory disclosure duties to annual-report note elements without an LLM call at inference.
+- ALEX: Adaptive Legal RAG via Complexity-Aware Routing and Coherence-Driven Evidence Optimization [paper](https://arxiv.org/abs/2612.14550) — Routes legal questions by complexity and supplements or prunes passage sets to produce more coherent evidence for legal RAG across bar-exam and housing-statute QA.
+
 - Let the Reranker Read the Judgment: Long Query-Focused Evidence and a Query-Adaptive Mixture of Experts for Legal Retrieval [paper](https://arxiv.org/abs/2612.11751) — Reranks retrieved judgments, statutes, and licences using long query-focused excerpts plus a query-adaptive fuser. It cannot recover relevant documents absent from the first-stage pool.
 
 - MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding [paper](https://arxiv.org/abs/2612.11687) — Grounds LLM fact extraction in operative notes and enforces encoded CMS billing edits in an executable graph; scope is evidence-backed CPT coding, not a general compliance determination.
@@ -406,6 +411,8 @@ This repository tracks papers and resources about large language models (LLMs) i
 
 ## Legal Agent
 
+- Atlas-Patent: Developing a High-Fidelity Search Agent for Patent Practice [paper](https://arxiv.org/abs/2612.15137) — Supports multi-turn prior-art and invalidity searches, tracks claim-element constraints, exposes evidence in original patent text, and leaves search decisions and claim-chart judgments open to practitioner review.
+
 - SELAS: Self-Evolving Legal Agent System [paper](https://arxiv.org/abs/2612.12551) — Revises Swiss statute- and case-law retrieval skills using failure traces, expert-annotated citation feedback, a lesson reviewer, and clean-context verification. The loop updates skills rather than training a new law LLM.
 
 - MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding [paper](https://arxiv.org/abs/2612.11687) — The agent quotes operative-note facts while a deterministic executor enforces encoded billing rules and turns unresolved deciding facts into clinician questions.
@@ -591,6 +598,9 @@ This repository tracks papers and resources about large language models (LLMs) i
 - Agentic Evaluation of Copyright Law Compliance [paper](https://papers.cool/arxiv/2607.21799)
 
 ## Data Resources for Large Language Models in Law
+
+- Graph-Based Evidence Retrieval and System 1 Decisions for Insurance Question Answering in Persian and English [paper](https://arxiv.org/abs/2612.15075) — Builds two insurance evidence graphs and a 400-question evaluation set, 200 questions per corpus, with complementary evidence annotations.
+- Automated Arabic Employment Contract Compliance Review under the Saudi Labor Law: The AraEmpCont Dataset and a Comparison of Fine-Tuning, RAG, and Hybrid LLM Approaches [paper](https://arxiv.org/abs/2612.14920) — Introduces AraEmpCont, with 627 LLM-generated training clauses and 227 expert-validated evaluation clauses. The examples do not constitute a representative corpus of signed contracts.
 
 - Cekura Bench: Benchmarking Realtime Voice Agents Under Cue-Anchored Perturbations [paper](https://arxiv.org/abs/2612.12131) — Includes 23 scripted Medicare brokerage intake scenarios testing recording and marketing disclosures, consent, and caregiver authority, within a broader 82-scenario voice-agent benchmark with mock tools and fictitious records.
 
@@ -821,6 +831,12 @@ This repository tracks papers and resources about large language models (LLMs) i
 - Do Small Models Use the Law You Give Them? Context-Injected Fine-Tuning for Legal QA in Bangladesh [paper](https://papers.cool/arxiv/2607.23446)
 
 ## Evaluation
+
+- Graph-Based Evidence Retrieval and System 1 Decisions for Insurance Question Answering in Persian and English [paper](https://arxiv.org/abs/2612.15075) — Graph expansion increases complete evidence recall from 53.0% to 81.5% in Persian and from 32.5% to 60.5% in English while lowering primary-passage recall. This compares two corpora and workflows, not a controlled language effect or a coverage determination.
+- Automated Arabic Employment Contract Compliance Review under the Saudi Labor Law: The AraEmpCont Dataset and a Comparison of Fine-Tuning, RAG, and Hybrid LLM Approaches [paper](https://arxiv.org/abs/2612.14920) — Compares 18 configurations on AraEmpCont; the hybrid setup reports up to 72.6% answer accuracy and 78.7% factual correctness. Scope is Arabic clauses and a curated test set, not certification of contract compliance.
+- Towards Training Compact Encoders on Large Language Model Annotated Labels to Check Disclosures in Financial Reports [paper](https://arxiv.org/abs/2612.14819) — Reports Sensitivity@5 of 0.98–0.99 on element-level splits with GPT-4.1 labels. Re-created splits contain near-duplicate train/test elements; these scores do not establish independent auditor agreement or filing-level compliance.
+- ALEX: Adaptive Legal RAG via Complexity-Aware Routing and Coherence-Driven Evidence Optimization [paper](https://arxiv.org/abs/2612.14550) — Improves accuracy by 8.95 and 5.49 percentage points over the strongest tested baselines on Bar Exam QA and Housing Statute QA, respectively. Full ALEX uses more tokens than the comparators in the reported table; benchmark QA is not legal-practice validation.
+- Atlas-Patent: Developing a High-Fidelity Search Agent for Patent Practice [paper](https://arxiv.org/abs/2612.15137) — Reports a blind comparison on practitioner invalidity-search tasks and a three-week closed beta with 16 patent professionals from five firms. These are small-scale search and usability signals, not proof of patentability or invalidity.
 
 - SELAS: Self-Evolving Legal Agent System [paper](https://arxiv.org/abs/2612.12551) — On the curated Swiss-law citation task, statute recall improves from 0.262 to 0.452 and F1 from 0.161 to 0.349. The table concerns citation retrieval, not legal-answer correctness; validation across jurisdictions and live practitioner feedback is not established.
 - Let the Reranker Read the Judgment: Long Query-Focused Evidence and a Query-Adaptive Mixture of Experts for Legal Retrieval [paper](https://arxiv.org/abs/2612.11751) — Across 21 legal datasets in four languages, long evidence lifts macro nDCG@10 from 79.40 to 81.30, with the mixture reaching 81.60; frozen variants also improve over short evidence in a three-dataset transfer test. These are retrieval, not downstream legal-answer, metrics.
