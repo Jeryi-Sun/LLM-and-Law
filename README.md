@@ -75,6 +75,8 @@ This repository tracks papers and resources about large language models (LLMs) i
 
 ## Applications of Large Language Models in Legal Tasks
 
+- Reading the Bench: Forecasting Appellate Outcomes from Judges' Words and Voices with Large Language Models [paper](https://arxiv.org/abs/2612.17521) — Uses speaker-labelled U.S. appellate transcripts and LLM stance labels to study whether oral argument predicts votes and case dispositions. Acoustic signals show associations but add no predictive gain to the transcript model in the held-out-outcome comparison.
+
 - Graph-Based Evidence Retrieval and System 1 Decisions for Insurance Question Answering in Persian and English [paper](https://arxiv.org/abs/2612.15075) — Builds reviewed links between insurance provisions, exclusions, and tables for evidence-grounded RAG on Iranian regulations and Singaporean policy wordings.
 - Automated Arabic Employment Contract Compliance Review under the Saudi Labor Law: The AraEmpCont Dataset and a Comparison of Fine-Tuning, RAG, and Hybrid LLM Approaches [paper](https://arxiv.org/abs/2612.14920) — Supports clause-level Arabic employment-contract review against Saudi Labor Law using fine-tuning, statute retrieval, article citation, and self-critique. Binding decisions remain with legal reviewers.
 - Towards Training Compact Encoders on Large Language Model Annotated Labels to Check Disclosures in Financial Reports [paper](https://arxiv.org/abs/2612.14819) — Uses LLM-derived duty lists and labels to train compact encoders that match German HGB statutory disclosure duties to annual-report note elements without an LLM call at inference.
@@ -476,6 +478,8 @@ This repository tracks papers and resources about large language models (LLMs) i
 
 ## Legal Problems of Large Language Models
 
+- BIAS-LL: Understanding Bias in Legal Natural Language Processing [paper](https://arxiv.org/abs/2612.17473) — Scopes 32 studies using legal language data, including judgments, case summaries and privacy policies, to distinguish dataset reference labels, bias metrics and legal implications. The review covers LLM and other NLP studies; agreement with historical outcomes does not establish fairer treatment.
+
 - AI Agents Are Not Agents: A Research Agenda for Fiduciary Duties and Accountability in AI Delegation [paper](https://arxiv.org/abs/2612.11930) — Reviews 62 selected sources on AI delegation through common-law agency and fiduciary duties, distinguishing user delegation from retained provider control. This is a legal research agenda, not a benchmark, a binding statement of law, or a tested liability allocation.
 
 - CommonsWire: A Maintained, Rights-Checked Corpus of Openly Licensed News in 50 Languages [paper](https://arxiv.org/abs/2612.05772) — Builds a 297,287-article corpus with article-level license and attribution records, source-page provenance and correction/removal history. Included for copyright and dataset provenance; source-page checks are not an independent legal determination or a claim of permission for every downstream use.
@@ -831,6 +835,8 @@ This repository tracks papers and resources about large language models (LLMs) i
 - Do Small Models Use the Law You Give Them? Context-Injected Fine-Tuning for Legal QA in Bangladesh [paper](https://papers.cool/arxiv/2607.23446)
 
 ## Evaluation
+
+- Reading the Bench: Forecasting Appellate Outcomes from Judges' Words and Voices with Large Language Models [paper](https://arxiv.org/abs/2612.17521) — Reports 80% accuracy and 0.87 AUC on 279 appeals decided after the model's stated training cutoff, compared with 65% accuracy for always predicting affirmance. Outcomes were masked, but most arguments predated that cutoff; this is not a prospective trial.
 
 - Graph-Based Evidence Retrieval and System 1 Decisions for Insurance Question Answering in Persian and English [paper](https://arxiv.org/abs/2612.15075) — Graph expansion increases complete evidence recall from 53.0% to 81.5% in Persian and from 32.5% to 60.5% in English while lowering primary-passage recall. This compares two corpora and workflows, not a controlled language effect or a coverage determination.
 - Automated Arabic Employment Contract Compliance Review under the Saudi Labor Law: The AraEmpCont Dataset and a Comparison of Fine-Tuning, RAG, and Hybrid LLM Approaches [paper](https://arxiv.org/abs/2612.14920) — Compares 18 configurations on AraEmpCont; the hybrid setup reports up to 72.6% answer accuracy and 78.7% factual correctness. Scope is Arabic clauses and a curated test set, not certification of contract compliance.
