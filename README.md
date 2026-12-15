@@ -75,6 +75,10 @@ This repository tracks papers and resources about large language models (LLMs) i
 
 ## Applications of Large Language Models in Legal Tasks
 
+- Policy-Gated Verifiable Inference for GraphRAG [paper](https://arxiv.org/abs/2612.20492) — Builds a GraphRAG pipeline over six statutory and regulatory corpora, including GDPR and the EU AI Act. Signed receipts bind retrieval evidence, policy version and response for later auditing; receipt integrity does not establish legal correctness.
+- Beyond Task Completion: Measuring AI's Ability to Anticipate Human Work [paper](https://arxiv.org/abs/2612.19590) — Evaluates LLM forecasting of remaining team hours on legal matters from one law firm. EFFORT-Bench compares 12 LLMs and 10 non-LLM baselines and separates accuracy from evidence use and uncertainty calibration; it does not assess legal reasoning.
+- Open for All, Fit for One: LLM-Embeddings of Procurement Eligibility Requirements as Ex-Ante Corruption Risk Signal [paper](https://arxiv.org/abs/2612.19432) — Encodes eligibility clauses from 4,718 Estonian public procurements to flag single-bid risk before award. Text embeddings improve within-sector ROC-AUC by up to 0.25; single bidding is an audit lead, not proof of corruption.
+
 - Reading the Bench: Forecasting Appellate Outcomes from Judges' Words and Voices with Large Language Models [paper](https://arxiv.org/abs/2612.17521) — Uses speaker-labelled U.S. appellate transcripts and LLM stance labels to study whether oral argument predicts votes and case dispositions. Acoustic signals show associations but add no predictive gain to the transcript model in the held-out-outcome comparison.
 
 - Graph-Based Evidence Retrieval and System 1 Decisions for Insurance Question Answering in Persian and English [paper](https://arxiv.org/abs/2612.15075) — Builds reviewed links between insurance provisions, exclusions, and tables for evidence-grounded RAG on Iranian regulations and Singaporean policy wordings.
@@ -603,6 +607,8 @@ This repository tracks papers and resources about large language models (LLMs) i
 
 ## Data Resources for Large Language Models in Law
 
+- PoliRAG-Bench: A Multi-Domain Benchmark for Citation-Aware Retrieval-Augmented Generation in Polish [paper](https://arxiv.org/abs/2612.19069) — Provides six human-annotated Polish RAG datasets spanning law and other domains, with deterministic answer, citation and abstention checks plus LLM-based judging. Aggregate results span all domains, not just legal retrieval.
+
 - Graph-Based Evidence Retrieval and System 1 Decisions for Insurance Question Answering in Persian and English [paper](https://arxiv.org/abs/2612.15075) — Builds two insurance evidence graphs and a 400-question evaluation set, 200 questions per corpus, with complementary evidence annotations.
 - Automated Arabic Employment Contract Compliance Review under the Saudi Labor Law: The AraEmpCont Dataset and a Comparison of Fine-Tuning, RAG, and Hybrid LLM Approaches [paper](https://arxiv.org/abs/2612.14920) — Introduces AraEmpCont, with 627 LLM-generated training clauses and 227 expert-validated evaluation clauses. The examples do not constitute a representative corpus of signed contracts.
 
@@ -796,6 +802,8 @@ This repository tracks papers and resources about large language models (LLMs) i
 
 ## Law LLMs
 
+- From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo [paper](https://arxiv.org/abs/2612.22933) — Uses iterative multi-agent training to adapt LLMs on MBE IRAC data and evaluates on held-out MMLU law tasks and CaseHOLD. Legal checkpoints reach 58.00–60.62% mean accuracy for autonomy levels 2–4; public baselines use different models and budgets.
+
 - Towards Better Legal Reasoning LLMs: Signal Balancing and Reward Scheduling [paper](https://arxiv.org/abs/2611.15346) — Trains legal-domain variants of Llama-3.1-8B and Qwen3-8B through JurisCoT-SFT and LABPO. These are adapted existing backbones, not a new foundation architecture; predefined rewards, extra rollback costs and untested larger-scale behavior remain limitations.
 
 - Compression Through a Context Lens: Evaluating Adaptation, Quantization, and Distillation in Arabic Legal LLMs [paper](https://arxiv.org/abs/2611.07988) — Studies legal-domain CPT/SFT adaptation, post-training quantization and hard-label distillation of FANAR, JAIS and Qwen models; these are adapted/compressed existing models, not a new legal foundation architecture.
@@ -835,6 +843,9 @@ This repository tracks papers and resources about large language models (LLMs) i
 - Do Small Models Use the Law You Give Them? Context-Injected Fine-Tuning for Legal QA in Bangladesh [paper](https://papers.cool/arxiv/2607.23446)
 
 ## Evaluation
+
+- Benchmarking hosted and local System One models on regulated and sensitive text [paper](https://arxiv.org/abs/2612.22646) — Compares eight decision models on identical items, including tax statutes, contracts and privacy policies. Two local 27B models matched hosted Jev on pooled AUROC across the mixed-domain benchmark; that does not establish parity on each legal dataset.
+- Swiss-Bench PII (SBP-004): HelveticPII, a Multi-Layer Benchmark for Offline Multilingual Swiss Document Redaction Beyond Flat-Text NER [paper](https://arxiv.org/abs/2612.20774) — Benchmarks Swiss document redaction by checking PII removal and legal-citation preservation together. Compares nine local LLMs with open detectors and a closed reference pipeline; the benchmark also tests spreadsheet and embedded-media leaks.
 
 - Reading the Bench: Forecasting Appellate Outcomes from Judges' Words and Voices with Large Language Models [paper](https://arxiv.org/abs/2612.17521) — Reports 80% accuracy and 0.87 AUC on 279 appeals decided after the model's stated training cutoff, compared with 65% accuracy for always predicting affirmance. Outcomes were masked, but most arguments predated that cutoff; this is not a prospective trial.
 
