@@ -75,6 +75,8 @@ This repository tracks papers and resources about large language models (LLMs) i
 
 ## Applications of Large Language Models in Legal Tasks
 
+- SPECTER3: Embeddings for Scientific Search and Patent Retrieval [paper](https://arxiv.org/abs/2612.23488) — Trains language-model embeddings for scientific papers and patents, with a separate evaluation of patent retrieval including prior-art tasks. SPECTER3-large reached 0.969 nDCG@10 on PatenTEB, below the specialist baseline at 0.983; retrieval is not a patentability determination.
+
 - Policy-Gated Verifiable Inference for GraphRAG [paper](https://arxiv.org/abs/2612.20492) — Builds a GraphRAG pipeline over six statutory and regulatory corpora, including GDPR and the EU AI Act. Signed receipts bind retrieval evidence, policy version and response for later auditing; receipt integrity does not establish legal correctness.
 - Beyond Task Completion: Measuring AI's Ability to Anticipate Human Work [paper](https://arxiv.org/abs/2612.19590) — Evaluates LLM forecasting of remaining team hours on legal matters from one law firm. EFFORT-Bench compares 12 LLMs and 10 non-LLM baselines and separates accuracy from evidence use and uncertainty calibration; it does not assess legal reasoning.
 - Open for All, Fit for One: LLM-Embeddings of Procurement Eligibility Requirements as Ex-Ante Corruption Risk Signal [paper](https://arxiv.org/abs/2612.19432) — Encodes eligibility clauses from 4,718 Estonian public procurements to flag single-bid risk before award. Text embeddings improve within-sector ROC-AUC by up to 0.25; single bidding is an audit lead, not proof of corruption.
@@ -843,6 +845,8 @@ This repository tracks papers and resources about large language models (LLMs) i
 - Do Small Models Use the Law You Give Them? Context-Injected Fine-Tuning for Legal QA in Bangladesh [paper](https://papers.cool/arxiv/2607.23446)
 
 ## Evaluation
+
+- A Benchmark for Long-Horizon Reasoning with Dispute Resolution [paper](https://arxiv.org/abs/2612.23283) — Benchmarks open-ended LLM legal research on scenarios derived from Ontario employment disputes. Uses expert-written references and rubrics plus legally equivalent fact variants; the jurisdiction and practice area are limited, and model judging does not replace expert review.
 
 - Benchmarking hosted and local System One models on regulated and sensitive text [paper](https://arxiv.org/abs/2612.22646) — Compares eight decision models on identical items, including tax statutes, contracts and privacy policies. Two local 27B models matched hosted Jev on pooled AUROC across the mixed-domain benchmark; that does not establish parity on each legal dataset.
 - Swiss-Bench PII (SBP-004): HelveticPII, a Multi-Layer Benchmark for Offline Multilingual Swiss Document Redaction Beyond Flat-Text NER [paper](https://arxiv.org/abs/2612.20774) — Benchmarks Swiss document redaction by checking PII removal and legal-citation preservation together. Compares nine local LLMs with open detectors and a closed reference pipeline; the benchmark also tests spreadsheet and embedded-media leaks.
