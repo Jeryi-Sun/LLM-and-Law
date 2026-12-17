@@ -75,6 +75,8 @@ This repository tracks papers and resources about large language models (LLMs) i
 
 ## Applications of Large Language Models in Legal Tasks
 
+- Hierarchical Encoders Outperform Large Language Models on Speaker and Role Attribution in Court Judgments [paper](https://arxiv.org/abs/2612.26491) — Uses a hierarchical encoder to distinguish speaker and rhetorical role in Indian court judgments for legal RAG. On 200 held-out judgments, corpus-weighted Core-4 F1 was 88.15% versus 83.38% for Claude Sonnet 5.5; this is attribution performance, not end-to-end legal QA.
+
 - SPECTER3: Embeddings for Scientific Search and Patent Retrieval [paper](https://arxiv.org/abs/2612.23488) — Trains language-model embeddings for scientific papers and patents, with a separate evaluation of patent retrieval including prior-art tasks. SPECTER3-large reached 0.969 nDCG@10 on PatenTEB, below the specialist baseline at 0.983; retrieval is not a patentability determination.
 
 - Policy-Gated Verifiable Inference for GraphRAG [paper](https://arxiv.org/abs/2612.20492) — Builds a GraphRAG pipeline over six statutory and regulatory corpora, including GDPR and the EU AI Act. Signed receipts bind retrieval evidence, policy version and response for later auditing; receipt integrity does not establish legal correctness.
@@ -419,6 +421,8 @@ This repository tracks papers and resources about large language models (LLMs) i
 
 ## Legal Agent
 
+- Wikis That Disagree: Pluralism as a Representation Primitive for Deliberative Knowledge Systems [paper](https://arxiv.org/abs/2612.25242) — Tests a five-agent system for preserving attributed disagreements across four Sunni schools of jurisprudence. On 30 queries, 73.3% had cited, school-attributed answers versus 0% for same-source raw-LLM and RAG baselines; coverage of relevant wiki pages limited performance.
+
 - Atlas-Patent: Developing a High-Fidelity Search Agent for Patent Practice [paper](https://arxiv.org/abs/2612.15137) — Supports multi-turn prior-art and invalidity searches, tracks claim-element constraints, exposes evidence in original patent text, and leaves search decisions and claim-chart judgments open to practitioner review.
 
 - SELAS: Self-Evolving Legal Agent System [paper](https://arxiv.org/abs/2612.12551) — Revises Swiss statute- and case-law retrieval skills using failure traces, expert-annotated citation feedback, a lesson reviewer, and clean-context verification. The loop updates skills rather than training a new law LLM.
@@ -608,6 +612,8 @@ This repository tracks papers and resources about large language models (LLMs) i
 - Agentic Evaluation of Copyright Law Compliance [paper](https://papers.cool/arxiv/2607.21799)
 
 ## Data Resources for Large Language Models in Law
+
+- BaLeQA: A Benchmark for Bangla Legal Question Answering [paper](https://arxiv.org/abs/2612.25477) — Provides 3,717 multiple-choice and 342 open-ended questions on Bangladeshi law, with lawyer-authored references for written questions and a lawyer-validated rubric. Measures exam-style legal QA rather than performance on live cases.
 
 - PoliRAG-Bench: A Multi-Domain Benchmark for Citation-Aware Retrieval-Augmented Generation in Polish [paper](https://arxiv.org/abs/2612.19069) — Provides six human-annotated Polish RAG datasets spanning law and other domains, with deterministic answer, citation and abstention checks plus LLM-based judging. Aggregate results span all domains, not just legal retrieval.
 
@@ -845,6 +851,8 @@ This repository tracks papers and resources about large language models (LLMs) i
 - Do Small Models Use the Law You Give Them? Context-Injected Fine-Tuning for Legal QA in Bangladesh [paper](https://papers.cool/arxiv/2607.23446)
 
 ## Evaluation
+
+- From general benchmarks to domain-specific retrieval: evaluating Bilge-embedding-1B and competing models on Turkish financial legislation [paper](https://arxiv.org/abs/2612.25729) — Evaluates ten embedding models and BM25 on 1,305 generated queries over Turkish financial legislation. Qwen3-Embedding-8B led Bilge-embedding-1B by 10.4 nDCG@10 points at the article level, reversing their order on a developer-reported general benchmark.
 
 - A Benchmark for Long-Horizon Reasoning with Dispute Resolution [paper](https://arxiv.org/abs/2612.23283) — Benchmarks open-ended LLM legal research on scenarios derived from Ontario employment disputes. Uses expert-written references and rubrics plus legally equivalent fact variants; the jurisdiction and practice area are limited, and model judging does not replace expert review.
 
