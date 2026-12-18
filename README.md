@@ -75,6 +75,8 @@ This repository tracks papers and resources about large language models (LLMs) i
 
 ## Applications of Large Language Models in Legal Tasks
 
+- CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG [paper](https://arxiv.org/abs/2612.27273) — Adds scope and exception reasoning to GraphRAG for regulatory QA. The food-safety regulations subset of SetQA contains 231 questions built from 373 regulatory articles; the method scored 64.3 versus 32.3 for the strongest baseline on this subset.
+
 - Hierarchical Encoders Outperform Large Language Models on Speaker and Role Attribution in Court Judgments [paper](https://arxiv.org/abs/2612.26491) — Uses a hierarchical encoder to distinguish speaker and rhetorical role in Indian court judgments for legal RAG. On 200 held-out judgments, corpus-weighted Core-4 F1 was 88.15% versus 83.38% for Claude Sonnet 5.5; this is attribution performance, not end-to-end legal QA.
 
 - SPECTER3: Embeddings for Scientific Search and Patent Retrieval [paper](https://arxiv.org/abs/2612.23488) — Trains language-model embeddings for scientific papers and patents, with a separate evaluation of patent retrieval including prior-art tasks. SPECTER3-large reached 0.969 nDCG@10 on PatenTEB, below the specialist baseline at 0.983; retrieval is not a patentability determination.
@@ -851,6 +853,10 @@ This repository tracks papers and resources about large language models (LLMs) i
 - Do Small Models Use the Law You Give Them? Context-Injected Fine-Tuning for Legal QA in Bangladesh [paper](https://papers.cool/arxiv/2607.23446)
 
 ## Evaluation
+
+- Fit for Purpose? Multi-Stakeholder Perspectives on Evaluations of Language-Based AI in Policing [paper](https://arxiv.org/abs/2612.29100) — Derives evaluation requirements for language AI in policing through a multi-stakeholder workshop, including LLM use for body-worn video summaries and case-file retrieval at investigation handover. The evidence is qualitative, not a deployment benchmark.
+
+- Specific or Generic? Localising Order Effects in LLM Judgements Across Two Cognitive Paradigms [paper](https://arxiv.org/abs/2612.29082) — Tests order effects in four open-weight LLMs, including a simulated jury task where prosecution context changes how the same defense evidence affects confidence in guilt. Null-effect controls reveal that most apparent human-like jury reversals are measurement artifacts.
 
 - From general benchmarks to domain-specific retrieval: evaluating Bilge-embedding-1B and competing models on Turkish financial legislation [paper](https://arxiv.org/abs/2612.25729) — Evaluates ten embedding models and BM25 on 1,305 generated queries over Turkish financial legislation. Qwen3-Embedding-8B led Bilge-embedding-1B by 10.4 nDCG@10 points at the article level, reversing their order on a developer-reported general benchmark.
 
