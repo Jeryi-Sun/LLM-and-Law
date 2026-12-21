@@ -75,6 +75,10 @@ This repository tracks papers and resources about large language models (LLMs) i
 
 ## Applications of Large Language Models in Legal Tasks
 
+- Not All Texts Are Equally Hard: Propagating Text-Specific Classification Error with a Frontier-Model Silver Standard [paper](https://arxiv.org/abs/2612.31293) — Classifies 35,550 trade-agreement articles for obligation and the ambition of market-opening commitments. Models article-specific errors with a frontier-model silver standard and propagates them into downstream estimates; this is text annotation, not authoritative treaty interpretation.
+
+- Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch: Non-Bijective Statutory Chaining, Split-Conformal Abstention, and the Linear-Readout Expressivity Dichotomy [paper](https://arxiv.org/abs/2612.29724) — Benchmarks graph-based language interfaces on Indian statutory succession and Supreme Court precedent retrieval, including cross-language queries and changes from the IPC to the BNS. Reported recall is scoped to the study's benchmark.
+
 - CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG [paper](https://arxiv.org/abs/2612.27273) — Adds scope and exception reasoning to GraphRAG for regulatory QA. The food-safety regulations subset of SetQA contains 231 questions built from 373 regulatory articles; the method scored 64.3 versus 32.3 for the strongest baseline on this subset.
 
 - Hierarchical Encoders Outperform Large Language Models on Speaker and Role Attribution in Court Judgments [paper](https://arxiv.org/abs/2612.26491) — Uses a hierarchical encoder to distinguish speaker and rhetorical role in Indian court judgments for legal RAG. On 200 held-out judgments, corpus-weighted Core-4 F1 was 88.15% versus 83.38% for Claude Sonnet 5.5; this is attribution performance, not end-to-end legal QA.
@@ -853,6 +857,8 @@ This repository tracks papers and resources about large language models (LLMs) i
 - Do Small Models Use the Law You Give Them? Context-Injected Fine-Tuning for Legal QA in Bangladesh [paper](https://papers.cool/arxiv/2607.23446)
 
 ## Evaluation
+
+- Evaluation of LLMs from a Preparation for Teacher Recruitment [paper](https://arxiv.org/abs/2612.30714) — Tests whether LLMs reproduce exact terms in Japan’s legally binding Curriculum Guidelines. Providing the source document improved answers on previously missed items but did not yield perfect performance; the task is exact wording, not legal interpretation.
 
 - Fit for Purpose? Multi-Stakeholder Perspectives on Evaluations of Language-Based AI in Policing [paper](https://arxiv.org/abs/2612.29100) — Derives evaluation requirements for language AI in policing through a multi-stakeholder workshop, including LLM use for body-worn video summaries and case-file retrieval at investigation handover. The evidence is qualitative, not a deployment benchmark.
 
