@@ -75,6 +75,10 @@ This repository tracks papers and resources about large language models (LLMs) i
 
 ## Applications of Large Language Models in Legal Tasks
 
+- The Law in Force, Not Yet Online: A Staged Evaluation of German Legislative Consolidation [paper](https://arxiv.org/abs/2612.35459) — Evaluates a staged LLM pipeline for applying 1,862 amendments across four German statutes. It matched the later consolidated text exactly for 56.4% of units versus 37.2% for direct editing with the same model; unresolved and substantive errors preclude replacing authoritative sources.
+
+- ViMELD: Vietnamese Multi-view Enhanced Legal Decoupling Framework for Legal Document Retrieval [paper](https://arxiv.org/abs/2612.32971) — Combines lexical, dense and citation-graph retrieval with an independently weighted Qwen3-8B scorer for Vietnamese statutory retrieval. Reports 0.8996 macro F2 on ALQAC 2025; the result concerns retrieval, not legal answer accuracy.
+
 - Not All Texts Are Equally Hard: Propagating Text-Specific Classification Error with a Frontier-Model Silver Standard [paper](https://arxiv.org/abs/2612.31293) — Classifies 35,550 trade-agreement articles for obligation and the ambition of market-opening commitments. Models article-specific errors with a frontier-model silver standard and propagates them into downstream estimates; this is text annotation, not authoritative treaty interpretation.
 
 - Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch: Non-Bijective Statutory Chaining, Split-Conformal Abstention, and the Linear-Readout Expressivity Dichotomy [paper](https://arxiv.org/abs/2612.29724) — Benchmarks graph-based language interfaces on Indian statutory succession and Supreme Court precedent retrieval, including cross-language queries and changes from the IPC to the BNS. Reported recall is scoped to the study's benchmark.
@@ -427,6 +431,8 @@ This repository tracks papers and resources about large language models (LLMs) i
 
 ## Legal Agent
 
+- Hydra: Scaling Multi-Agent Reinforcement Learning for Research [paper](https://arxiv.org/abs/2612.35149) — A general research agent with a concrete legal-research evaluation: Vals AI tested Hydra on Legal Research Bench v2 under an external tool harness. The paper reports an open-weight cost–accuracy frontier in that setting, not readiness for legal practice.
+
 - Wikis That Disagree: Pluralism as a Representation Primitive for Deliberative Knowledge Systems [paper](https://arxiv.org/abs/2612.25242) — Tests a five-agent system for preserving attributed disagreements across four Sunni schools of jurisprudence. On 30 queries, 73.3% had cited, school-attributed answers versus 0% for same-source raw-LLM and RAG baselines; coverage of relevant wiki pages limited performance.
 
 - Atlas-Patent: Developing a High-Fidelity Search Agent for Patent Practice [paper](https://arxiv.org/abs/2612.15137) — Supports multi-turn prior-art and invalidity searches, tracks claim-element constraints, exposes evidence in original patent text, and leaves search decisions and claim-chart judgments open to practitioner review.
@@ -618,6 +624,8 @@ This repository tracks papers and resources about large language models (LLMs) i
 - Agentic Evaluation of Copyright Law Compliance [paper](https://papers.cool/arxiv/2607.21799)
 
 ## Data Resources for Large Language Models in Law
+
+- Automated Collection of Data on Occupational Regulation Using AI Agents [paper](https://arxiv.org/abs/2612.33717) — Releases agent-collected, legislation-linked entry-regulation records for 53 professions across 48 jurisdictions. Validation achieved 90% on 300 reference questions across 18 pairs and does not measure extraneous false claims.
 
 - BaLeQA: A Benchmark for Bangla Legal Question Answering [paper](https://arxiv.org/abs/2612.25477) — Provides 3,717 multiple-choice and 342 open-ended questions on Bangladeshi law, with lawyer-authored references for written questions and a lawyer-validated rubric. Measures exam-style legal QA rather than performance on live cases.
 
@@ -816,6 +824,8 @@ This repository tracks papers and resources about large language models (LLMs) i
 
 ## Law LLMs
 
+- NusaStack: An Open Zero-PyTorch Sovereign Indonesian AI Suite and NusaBench 1.0 Zero-Leakage Benchmarks [paper](https://arxiv.org/abs/2612.31735) — Includes the Indonesian legal specialist NusaHukum-8B and a benchmark covering data protection, criminal law and tax. The reported specialist score is 68.61% on the authors’ suite; that is not a compliance certification.
+
 - From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo [paper](https://arxiv.org/abs/2612.22933) — Uses iterative multi-agent training to adapt LLMs on MBE IRAC data and evaluates on held-out MMLU law tasks and CaseHOLD. Legal checkpoints reach 58.00–60.62% mean accuracy for autonomy levels 2–4; public baselines use different models and budgets.
 
 - Towards Better Legal Reasoning LLMs: Signal Balancing and Reward Scheduling [paper](https://arxiv.org/abs/2611.15346) — Trains legal-domain variants of Llama-3.1-8B and Qwen3-8B through JurisCoT-SFT and LABPO. These are adapted existing backbones, not a new foundation architecture; predefined rewards, extra rollback costs and untested larger-scale behavior remain limitations.
@@ -857,6 +867,8 @@ This repository tracks papers and resources about large language models (LLMs) i
 - Do Small Models Use the Law You Give Them? Context-Injected Fine-Tuning for Legal QA in Bangladesh [paper](https://papers.cool/arxiv/2607.23446)
 
 ## Evaluation
+
+- Should We Let the LLM Decide? Diagnosing How Model Priors Bias Annotations and Downstream Estimates [paper](https://arxiv.org/abs/2612.33457) — Diagnoses how model priors bias text annotation, including paragraph-function classification in U.S. Supreme Court opinions. This is opinion annotation, not judgment prediction or legal advice.
 
 - Evaluation of LLMs from a Preparation for Teacher Recruitment [paper](https://arxiv.org/abs/2612.30714) — Tests whether LLMs reproduce exact terms in Japan’s legally binding Curriculum Guidelines. Providing the source document improved answers on previously missed items but did not yield perfect performance; the task is exact wording, not legal interpretation.
 
