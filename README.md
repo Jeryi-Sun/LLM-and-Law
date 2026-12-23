@@ -75,6 +75,8 @@ This repository tracks papers and resources about large language models (LLMs) i
 
 ## Applications of Large Language Models in Legal Tasks
 
+- BASH@GermEval Shared Task 2026: Transformer Ensembles for German Harmful Content Detection in Social Media [paper](https://arxiv.org/abs/2612.36733) — Includes a GermEval subtask classifying German social-media posts using defamation labels defined by Sections 185–187 StGB. The GBERT-Large plus Qwen2.5-7B submission scored 0.76 macro F1 on this subtask; it is not a legal determination.
+
 - The Law in Force, Not Yet Online: A Staged Evaluation of German Legislative Consolidation [paper](https://arxiv.org/abs/2612.35459) — Evaluates a staged LLM pipeline for applying 1,862 amendments across four German statutes. It matched the later consolidated text exactly for 56.4% of units versus 37.2% for direct editing with the same model; unresolved and substantive errors preclude replacing authoritative sources.
 
 - ViMELD: Vietnamese Multi-view Enhanced Legal Decoupling Framework for Legal Document Retrieval [paper](https://arxiv.org/abs/2612.32971) — Combines lexical, dense and citation-graph retrieval with an independently weighted Qwen3-8B scorer for Vietnamese statutory retrieval. Reports 0.8996 macro F2 on ALQAC 2025; the result concerns retrieval, not legal answer accuracy.
@@ -374,6 +376,8 @@ This repository tracks papers and resources about large language models (LLMs) i
 - Do Small Models Use the Law You Give Them? Context-Injected Fine-Tuning for Legal QA in Bangladesh [paper](https://papers.cool/arxiv/2607.23446)
 
 ## Legal Reasoning Models
+
+- Formalizing the Babylonian Talmud: Two-Layer Kernel Verification and Multi-Pass Consensus Across an Entire Legal Corpus [paper](https://arxiv.org/abs/2612.35870) — Combines language-model-assisted provenance checks with Lean 4 to formalize a historical legal corpus. Covers 37 tractates structurally and reports over 3,000 consensus theorems in 14 closed semantic kernels; kernel success is not exhaustive validation of legal interpretation.
 
 - Criterion-Activated Preference Synthesis: Attribution-Preserving Preference Data from Explicit Standards [paper](https://arxiv.org/abs/2611.18663) — Synthesizes and filters preference pairs from explicit criteria, including Chinese statutes, for DPO. Included for statute-grounded legal training; correlated model judges and single-seed experiments limit attribution and generalization claims.
 
@@ -867,6 +871,10 @@ This repository tracks papers and resources about large language models (LLMs) i
 - Do Small Models Use the Law You Give Them? Context-Injected Fine-Tuning for Legal QA in Bangladesh [paper](https://papers.cool/arxiv/2607.23446)
 
 ## Evaluation
+
+- When the Rule Is Clear but the Case Isn't: How User Claims Shape LLM Advice [paper](https://arxiv.org/abs/2612.37107) — Evaluates whether five LLMs accept an unsupported eligibility claim when applying UK government guidance. Across 63 scenarios, advice treating the rule as applicable rose from 12% to 73% when users asserted eligibility without supplying the decisive fact.
+
+- Weighing the scales: Language models as judges of regulatory impact assessments [paper](https://arxiv.org/abs/2612.37043) — Compares five language models with human raters on 21 Brazilian regulatory impact assessments and 50 criteria. Models agreed more with one another than with the reference rater; human ratings also diverged.
 
 - Should We Let the LLM Decide? Diagnosing How Model Priors Bias Annotations and Downstream Estimates [paper](https://arxiv.org/abs/2612.33457) — Diagnoses how model priors bias text annotation, including paragraph-function classification in U.S. Supreme Court opinions. This is opinion annotation, not judgment prediction or legal advice.
 
