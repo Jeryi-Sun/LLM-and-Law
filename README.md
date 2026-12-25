@@ -435,6 +435,8 @@ This repository tracks papers and resources about large language models (LLMs) i
 
 ## Legal Agent
 
+- Evolving Agent Expertise from Conversational Feedback [paper](https://arxiv.org/abs/2612.41207) — SkillWeave updates an agent’s skills, evidence-grounded knowledge, and skill applicability from feedback logs without updating model weights. Its legal evaluation covers judicial opinion generation, legal QA, summarization, and legal writing (241 held-out items), using simulated user feedback.
+
 - Hydra: Scaling Multi-Agent Reinforcement Learning for Research [paper](https://arxiv.org/abs/2612.35149) — A general research agent with a concrete legal-research evaluation: Vals AI tested Hydra on Legal Research Bench v2 under an external tool harness. The paper reports an open-weight cost–accuracy frontier in that setting, not readiness for legal practice.
 
 - Wikis That Disagree: Pluralism as a Representation Primitive for Deliberative Knowledge Systems [paper](https://arxiv.org/abs/2612.25242) — Tests a five-agent system for preserving attributed disagreements across four Sunni schools of jurisprudence. On 30 queries, 73.3% had cited, school-attributed answers versus 0% for same-source raw-LLM and RAG baselines; coverage of relevant wiki pages limited performance.
