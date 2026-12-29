@@ -75,6 +75,8 @@ This repository tracks papers and resources about large language models (LLMs) i
 
 ## Applications of Large Language Models in Legal Tasks
 
+- AEGIS: On-Device, Reversible Redaction of Client Information in Lawyers' Prompts to Cloud Language Models [paper](https://arxiv.org/abs/2612.43974) — Replaces client identifiers locally before lawyers send prompts to cloud language models, while keeping public legal citations readable. It removed 89.0% of direct identifiers on held-out synthetic prompts; residual disclosure remains possible.
+
 - BASH@GermEval Shared Task 2026: Transformer Ensembles for German Harmful Content Detection in Social Media [paper](https://arxiv.org/abs/2612.36733) — Includes a GermEval subtask classifying German social-media posts using defamation labels defined by Sections 185–187 StGB. The GBERT-Large plus Qwen2.5-7B submission scored 0.76 macro F1 on this subtask; it is not a legal determination.
 
 - The Law in Force, Not Yet Online: A Staged Evaluation of German Legislative Consolidation [paper](https://arxiv.org/abs/2612.35459) — Evaluates a staged LLM pipeline for applying 1,862 amendments across four German statutes. It matched the later consolidated text exactly for 56.4% of units versus 37.2% for direct editing with the same model; unresolved and substantive errors preclude replacing authoritative sources.
@@ -873,6 +875,8 @@ This repository tracks papers and resources about large language models (LLMs) i
 - Do Small Models Use the Law You Give Them? Context-Injected Fine-Tuning for Legal QA in Bangladesh [paper](https://papers.cool/arxiv/2607.23446)
 
 ## Evaluation
+
+- Post-Training a Russian-Language Model for Corporate Documents: Experiments, Skill Transfer, and a Comparison with T-Pro 2.0 [paper](https://arxiv.org/abs/2612.43270) — Evaluates a Qwen3-32B adaptation on 338 LegalBench-RU tasks and a DocBench subset containing 30 contracts. Globus outscored T-Pro on LegalBench-RU (59.01% vs. 55.70%) but trailed Qwen3-235B (66.19%).
 
 - When the Rule Is Clear but the Case Isn't: How User Claims Shape LLM Advice [paper](https://arxiv.org/abs/2612.37107) — Evaluates whether five LLMs accept an unsupported eligibility claim when applying UK government guidance. Across 63 scenarios, advice treating the rule as applicable rose from 12% to 73% when users asserted eligibility without supplying the decisive fact.
 
