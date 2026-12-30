@@ -75,6 +75,10 @@ This repository tracks papers and resources about large language models (LLMs) i
 
 ## Applications of Large Language Models in Legal Tasks
 
+- PatentSim: Improving Global Prior-Art Retrieval with Citation-Informed Embeddings [paper](https://arxiv.org/abs/2612.46361) — Uses patent examiners' X/Y citations to adapt an 8B embedding model for prior-art retrieval. Across 74.2 million English patent families, 41.5% of queries retrieved a cited family in the top 20; citation recall is not a patentability determination.
+
+- The Surface-Similarity Bias in Mind and Machine: A Two-Stage Test of Analogical Retrieval in Criminal Intelligence Reports [paper](https://arxiv.org/abs/2612.46721) — Reranks synthetic criminal-intelligence reports with a local LLM based on shared case structure. Reranking recovered seven of eight retained structural matches in the top seven; two of ten were already lost at first-stage retrieval. No real casework was evaluated.
+
 - AEGIS: On-Device, Reversible Redaction of Client Information in Lawyers' Prompts to Cloud Language Models [paper](https://arxiv.org/abs/2612.43974) — Replaces client identifiers locally before lawyers send prompts to cloud language models, while keeping public legal citations readable. It removed 89.0% of direct identifiers on held-out synthetic prompts; residual disclosure remains possible.
 
 - BASH@GermEval Shared Task 2026: Transformer Ensembles for German Harmful Content Detection in Social Media [paper](https://arxiv.org/abs/2612.36733) — Includes a GermEval subtask classifying German social-media posts using defamation labels defined by Sections 185–187 StGB. The GBERT-Large plus Qwen2.5-7B submission scored 0.76 macro F1 on this subtask; it is not a legal determination.
@@ -875,6 +879,8 @@ This repository tracks papers and resources about large language models (LLMs) i
 - Do Small Models Use the Law You Give Them? Context-Injected Fine-Tuning for Legal QA in Bangladesh [paper](https://papers.cool/arxiv/2607.23446)
 
 ## Evaluation
+
+- Large Language Measurement: Stability and Validity in LLM-Assisted Text Coding [paper](https://arxiv.org/abs/2612.46497) — Tests five LLMs on multiple text-coding corpora, including 250 commercial contracts (CUAD) and 404 EU climate-law articles (POLIANNA). Repeated-label consistency helps prioritize review, but it does not establish dataset-level validity.
 
 - Post-Training a Russian-Language Model for Corporate Documents: Experiments, Skill Transfer, and a Comparison with T-Pro 2.0 [paper](https://arxiv.org/abs/2612.43270) — Evaluates a Qwen3-32B adaptation on 338 LegalBench-RU tasks and a DocBench subset containing 30 contracts. Globus outscored T-Pro on LegalBench-RU (59.01% vs. 55.70%) but trailed Qwen3-235B (66.19%).
 
