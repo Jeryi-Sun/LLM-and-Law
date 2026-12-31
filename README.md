@@ -75,6 +75,8 @@ This repository tracks papers and resources about large language models (LLMs) i
 
 ## Applications of Large Language Models in Legal Tasks
 
+- Continual In-Domain Pre-training of Transformers to solve domain-specific NLP Tasks [paper](https://arxiv.org/abs/2612.48396) — Studies continual pretraining across several domains; the legal chapter tests FastDoc on CUAD contract-clause extraction. This is a thesis account of the method, not a new contract-review benchmark.
+
 - PatentSim: Improving Global Prior-Art Retrieval with Citation-Informed Embeddings [paper](https://arxiv.org/abs/2612.46361) — Uses patent examiners' X/Y citations to adapt an 8B embedding model for prior-art retrieval. Across 74.2 million English patent families, 41.5% of queries retrieved a cited family in the top 20; citation recall is not a patentability determination.
 
 - The Surface-Similarity Bias in Mind and Machine: A Two-Stage Test of Analogical Retrieval in Criminal Intelligence Reports [paper](https://arxiv.org/abs/2612.46721) — Reranks synthetic criminal-intelligence reports with a local LLM based on shared case structure. Reranking recovered seven of eight retained structural matches in the top seven; two of ten were already lost at first-stage retrieval. No real casework was evaluated.
@@ -512,6 +514,8 @@ This repository tracks papers and resources about large language models (LLMs) i
 
 ## Legal Problems of Large Language Models
 
+- Dutch ModernBERT: Pretraining, Design Ablations, and Text-and-Data-Mining Opt-Out Filtering [paper](https://arxiv.org/abs/2612.48583) — Measures the language-model quality cost of honoring machine-readable text-and-data-mining reservations, discussed under Article 4 of EU Directive 2019/790. Filtering experiments are not a determination of legal compliance.
+
 - BIAS-LL: Understanding Bias in Legal Natural Language Processing [paper](https://arxiv.org/abs/2612.17473) — Scopes 32 studies using legal language data, including judgments, case summaries and privacy policies, to distinguish dataset reference labels, bias metrics and legal implications. The review covers LLM and other NLP studies; agreement with historical outcomes does not establish fairer treatment.
 
 - AI Agents Are Not Agents: A Research Agenda for Fiduciary Duties and Accountability in AI Delegation [paper](https://arxiv.org/abs/2612.11930) — Reviews 62 selected sources on AI delegation through common-law agency and fiduciary duties, distinguishing user delegation from retained provider control. This is a legal research agenda, not a benchmark, a binding statement of law, or a tested liability allocation.
@@ -879,6 +883,8 @@ This repository tracks papers and resources about large language models (LLMs) i
 - Do Small Models Use the Law You Give Them? Context-Injected Fine-Tuning for Legal QA in Bangladesh [paper](https://papers.cool/arxiv/2607.23446)
 
 ## Evaluation
+
+- Benchmarking and Distilling an LLM-Built 10-K Knowledge Graph [paper](https://arxiv.org/abs/2612.48022) — Aligns triples from SEC Form 10-K filings to source spans and evaluates on 49 unseen companies. Only 52% of teacher triples aligned; the 10-K score measures agreement with aligned labels rather than legal or factual correctness.
 
 - Large Language Measurement: Stability and Validity in LLM-Assisted Text Coding [paper](https://arxiv.org/abs/2612.46497) — Tests five LLMs on multiple text-coding corpora, including 250 commercial contracts (CUAD) and 404 EU climate-law articles (POLIANNA). Repeated-label consistency helps prioritize review, but it does not establish dataset-level validity.
 
