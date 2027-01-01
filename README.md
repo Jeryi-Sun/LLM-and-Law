@@ -641,6 +641,8 @@ This repository tracks papers and resources about large language models (LLMs) i
 
 ## Data Resources for Large Language Models in Law
 
+- Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter [paper](https://arxiv.org/abs/2612.49429) — Releases 2,150.7 hours of Serbian National Assembly proceedings from 419 sitting days, aligning audio to official stenographic records or ParlaMint text at word and character level. This is a legislative-record resource, not a legal reasoning benchmark.
+
 - Automated Collection of Data on Occupational Regulation Using AI Agents [paper](https://arxiv.org/abs/2612.33717) — Releases agent-collected, legislation-linked entry-regulation records for 53 professions across 48 jurisdictions. Validation achieved 90% on 300 reference questions across 18 pairs and does not measure extraneous false claims.
 
 - BaLeQA: A Benchmark for Bangla Legal Question Answering [paper](https://arxiv.org/abs/2612.25477) — Provides 3,717 multiple-choice and 342 open-ended questions on Bangladeshi law, with lawyer-authored references for written questions and a lawyer-validated rubric. Measures exam-style legal QA rather than performance on live cases.
@@ -840,6 +842,8 @@ This repository tracks papers and resources about large language models (LLMs) i
 
 ## Law LLMs
 
+- What Expert Tasks Teach Inkling: Reinforcement Learning for Professional Work [paper](https://arxiv.org/abs/2612.49801) — Post-trains a dedicated legal version of the open-weight Inkling 2 Small on expert tasks, including appeal-issue analysis. Dayjob legal pass rate rises from 2.0% to 11.0% under a rubric and false-statement check.
+
 - NusaStack: An Open Zero-PyTorch Sovereign Indonesian AI Suite and NusaBench 1.0 Zero-Leakage Benchmarks [paper](https://arxiv.org/abs/2612.31735) — Includes the Indonesian legal specialist NusaHukum-8B and a benchmark covering data protection, criminal law and tax. The reported specialist score is 68.61% on the authors’ suite; that is not a compliance certification.
 
 - From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo [paper](https://arxiv.org/abs/2612.22933) — Uses iterative multi-agent training to adapt LLMs on MBE IRAC data and evaluates on held-out MMLU law tasks and CaseHOLD. Legal checkpoints reach 58.00–60.62% mean accuracy for autonomy levels 2–4; public baselines use different models and budgets.
@@ -883,6 +887,8 @@ This repository tracks papers and resources about large language models (LLMs) i
 - Do Small Models Use the Law You Give Them? Context-Injected Fine-Tuning for Legal QA in Bangladesh [paper](https://papers.cool/arxiv/2607.23446)
 
 ## Evaluation
+
+- When Does Merging by Language Help? Translated Copies in Multilingual Retrieval Evaluation [paper](https://arxiv.org/abs/2612.51008) — Tests multilingual retrieval on European Parliament debate titles and speeches. Equal-share merging trails the best tuned correction by 6–15 nDCG@20 points on the two parliamentary pools, unlike on fully translated copies.
 
 - Benchmarking and Distilling an LLM-Built 10-K Knowledge Graph [paper](https://arxiv.org/abs/2612.48022) — Aligns triples from SEC Form 10-K filings to source spans and evaluates on 49 unseen companies. Only 52% of teacher triples aligned; the 10-K score measures agreement with aligned labels rather than legal or factual correctness.
 
